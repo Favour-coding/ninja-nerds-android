@@ -4,15 +4,15 @@
 
 Developed by FavourStack. Formerly Ninja Nerds.
 
-[**Download the current Android release (Ninja Nerds APK)**](https://github.com/Favour-coding/ninja-nerds-android/raw/refs/heads/main/Ninja-Nerds.apk) · [Open the Academy](https://ninjanerds.ai.studio/)
+[**Download The Excellencia for Android (APK)**](https://github.com/Favour-coding/ninja-nerds-android/raw/refs/heads/main/The-Excellencia.apk) · [Open the Academy](https://ninjanerds.ai.studio/)
 
 The Excellencia helps JAMB and UTME students practise English, Physics, Chemistry and Biology. Study offline or sign in with your Academy account to see your schedule and progress.
 
 ## Android release
 
-The rebrand is in progress. The existing signed download and website may still display the former name until their respective updates are published. The APK below has not been modified.
+The signed Android release now displays The Excellencia (1.0.6). The website may still display the former name until its independent update is published. The original APK download address remains compatible.
 
-Open the APK on Android to install Ninja Nerds (`com.timstudio.ninjanerds`). This release installs alongside the preview. Local history stays in the preview, so keep it installed if you need those records.
+Open the APK on Android to install The Excellencia (`com.timstudio.ninjanerds`). It uses the same signing certificate and application ID as the previous production release, so existing production installations can be updated without uninstalling. This release installs alongside the separate preview. Local history stays in the preview, so keep it installed if you need those records.
 
 - **Practice** by topic and revisit mistakes.
 - **Mock** runs offline CBT sessions with a timer, calculator and question flags. Offline results do not count towards official rankings.
@@ -27,7 +27,7 @@ Live background delivery and physical device compatibility are still being evalu
 APK SHA-256
 
 ```text
-fc368a5518ebeb2fbf1d6012a68722846441cb18d5b9d5c6b9276cd7803c88ec
+e8730a70088bcbff247d49f14efb9ddffba98643e8ca43668d11b3d057ea7c8e
 ```
 
 ## Feedback
