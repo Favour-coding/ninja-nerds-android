@@ -4,9 +4,9 @@
 
 Ninja Nerds helps JAMB and UTME students practise English, Physics, Chemistry and Biology. Study offline or sign in with your Academy account to see your schedule and progress.
 
-## Android preview
+## Android release
 
-This repository hosts the Android preview for testing. Open the APK on Android to install it. If you already have the previous preview, install this update over it to keep local study history. The production app uses a separate package.
+Open the APK on Android to install Ninja Nerds (`com.timstudio.ninjanerds`). This release installs alongside the preview. Local history stays in the preview, so keep it installed if you need those records.
 
 - **Practice** by topic and revisit mistakes.
 - **Mock** runs offline CBT sessions with a timer, calculator and question flags. Offline results do not count towards official rankings.
@@ -21,7 +21,7 @@ Live background delivery and physical device compatibility are still being evalu
 APK SHA-256
 
 ```text
-90abb0132546b03e75b0bbf80a3f6ed2d57e1d58913c0bfff6f6c686efe6d2c3
+fc368a5518ebeb2fbf1d6012a68722846441cb18d5b9d5c6b9276cd7803c88ec
 ```
 
 ## Feedback
